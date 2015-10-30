@@ -3,7 +3,6 @@ Create an information system for a public library. The system should keep track 
 
 ##Use case diagram
 ![Use case diagram](https://raw.githubusercontent.com/formanek/PA165-Library/master/Library-UseCase.png)
-
 ##Class diagram
 ![Class diagram](https://raw.githubusercontent.com/formanek/PA165-Library/master/ClassDiagram.jpg)
 
